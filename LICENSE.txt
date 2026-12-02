@@ -1,0 +1,5 @@
+Copyright (c) 2026 Alosh EG. All rights reserved.
+KINET Tools is free to use with KINET Animator. It is not open source.
+You may not decompile, extract, modify, rebuild or reupload KINET Tools,
+and you may not share edited or copied versions of it.
+Renders and videos you make with KINET Tools belong to you.
