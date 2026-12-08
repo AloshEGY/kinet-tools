@@ -2,10 +2,6 @@
 
 Companion app for KINET Animator: synced video reference and one-click renders for Roblox Studio.
 
-## Download
-
-**[Download KINET Tools (Windows)](https://github.com/AloshEGY/kinet-tools/releases/latest/download/KINET-Tools.zip)**
-
 ## What it does
 
 - **Video preview:** play a reference video next to Studio, synced with your animation.
